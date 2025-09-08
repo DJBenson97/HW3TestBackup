@@ -40,7 +40,7 @@ submitting your code.
 
 ---
 
-- [ ] Each method that is larger than xx lines (I haven't decided on a number yet, but probably between 10 and 20)
+- [ ] Each method that is larger than 20 lines, if it tries to do more than one thing
 - [ ] Each use of System.out.println in your main code – replace it with logging statements.
 - [ ] Include citations (URLs or AI agent) of any code from external sources.
 
