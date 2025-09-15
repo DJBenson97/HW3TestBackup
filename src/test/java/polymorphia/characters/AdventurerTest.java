@@ -8,9 +8,9 @@ class AdventurerTest {
 
     @Test
     public void testConstructor() {
-        Adventurer hero = new Adventurer("Hero");
+        Adventurer hero = new Adventurer("Hero", 10.0);
         assertEquals("Hero", hero.getName());
-        assertEquals(Character.DEFAULT_INITIAL_HEALTH, hero.getHealth());
+        assertEquals(10.0, hero.getHealth());
     }
 
 }

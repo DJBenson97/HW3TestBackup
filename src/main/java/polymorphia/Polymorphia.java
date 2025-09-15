@@ -1,96 +1,39 @@
 package polymorphia;
 
 import org.slf4j.Logger;
-import polymorphia.characters.Character;
+import org.slf4j.LoggerFactory;
+import polymorphia.characters.Adventurer;
+import polymorphia.characters.Creature;
 
-import java.util.List;
-import java.util.Random;
+public class Polymorphia { // top level game driver
+    private static final Logger log = LoggerFactory.getLogger(Polymorphia.class);
 
-public class Polymorphia {
-    static Logger logger = org.slf4j.LoggerFactory.getLogger(Polymorphia.class);
+    private final Die d6 = new Die(6);                  // six sided die for combat
+    private final Maze maze = new Maze();               // maze environment (2x2 by default)
+    private final Adventurer adventurer = new Adventurer("Bilbo", 5.0); // adventurer starting health
+    private final Creature creature = new Creature("Ogre", 5.0);        // creature starting health
 
-    Maze maze;
-    Integer turnCount = 0;
-    final Random rand = new Random();
+    private boolean over = false; // becomes true when play() finishes
 
-    public Polymorphia() {
-        maze = new Maze();
+    public Polymorphia() { // populate maze with adventurer and creature
+        maze.populate(adventurer, creature);
     }
 
-    public String toString() {
-        return "Polymorphia MAZE: turn " + turnCount + "\n" + maze.toString();
-    }
-
-    public Boolean isOver() {
-        return !hasLivingCreatures() || !hasLivingAdventurers();
-    }
-
-    public Boolean hasLivingCreatures() {
-        return maze.hasLivingCreatures();
-    }
-
-    public Boolean hasLivingAdventurers() {
-        return maze.hasLivingAdventurers();
-    }
-
-    public void playTurn() {
-        if (turnCount == 0) {
-            System.out.println("Starting play...");
+    public void play() { // main game loop
+        log.info("Starting play...");
+        int turn = 1;
+        while (!maze.isOver() && turn <= 50) {
+            String snap = maze.runTurnAndSnapshot(turn, d6); // state of the game after every turn
+            log.info("\n{}", snap); // log full snapshot at INFO
+            turn++;
         }
-        turnCount += 1;
-
-        // Process all the characters in random order
-        List<Character> characters = getLivingCharacters();
-        while (!characters.isEmpty()) {
-            int index = rand.nextInt(characters.size());
-            characters.get(index).doAction();
-            characters.remove(index);
-        }
+        // log end of game + who won
+        String winner = (adventurer.getHealth() > 0) ? "Adventurers" : "Creatures";
+        log.info("Game over. Winner: {}", winner);
+        over = true;
     }
 
-    public List<Character> getLivingCharacters() {
-        return maze.getLivingCharacters();
-    }
-
-
-    public void play() {
-        while (!isOver()) {
-            System.out.println(this);
-            playTurn();
-        }
-        logger.info("The game ended after {} turns.\n", turnCount);
-        String eventDescription;
-        if (hasLivingAdventurers()) {
-            eventDescription = "The adventurers won! Left standing are: " + getAdventurerNames() + "\n";
-        } else if (hasLivingCreatures()) {
-            eventDescription = "The creatures won. Boo! Left standing are: " + getCreatureNames() + "\n";
-        } else {
-            eventDescription = "No team won! Everyone died!\n";
-        }
-        System.out.println(eventDescription);
-    }
-
-    String getAdventurerNames() {
-        return String.join(", ", getLivingCharacters().stream().map(Object::toString).toList());
-    }
-
-    String getCreatureNames() {
-        return String.join(", ", getLivingCreatures().stream().map(Object::toString).toList());
-    }
-
-    public List<Character> getLivingCreatures() {
-        return maze.getLivingCreatures();
-    }
-
-    public Character getWinner() {
-        if (!isOver() || !hasLivingCharacters()) {
-            // No one has won yet, or no one won -- all died
-            return null;
-        }
-        return getLivingCharacters().getFirst();
-    }
-
-    private boolean hasLivingCharacters() {
-        return maze.hasLivingCharacters();
+    public boolean isOver() { // true if play() has run to completion
+        return over;
     }
 }

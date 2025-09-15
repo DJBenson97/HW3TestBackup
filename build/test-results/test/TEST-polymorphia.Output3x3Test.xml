@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="polymorphia.Output3x3Test" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-09-15T05:19:07.751Z" hostname="Davids-MBP" time="0.002">
+  <properties/>
+  <testcase name="printFullRunOn3x3()" classname="polymorphia.Output3x3Test" time="0.002"/>
+  <system-out><![CDATA[Polymorphia MAZE: turn 1
+Northwest:
+North:
+Northeast:
+Adventurer Aria(health: 4.5) is here
+Creature Gnasher(health: 1.5) is here
+West:
+Center:
+East:
+Southwest:
+South:
+Southeast:
+
+Polymorphia MAZE: turn 2
+Northwest:
+North:
+Northeast:
+Adventurer Aria(health: 4) is here
+Creature Gnasher(health: 1) is here
+West:
+Center:
+East:
+Southwest:
+South:
+Southeast:
+
+Polymorphia MAZE: turn 3
+Northwest:
+North:
+Northeast:
+Adventurer Aria(health: 2.5) is here
+Creature Gnasher(health: 0.5) is here
+West:
+Center:
+East:
+Southwest:
+South:
+Southeast:
+
+23:19:07.753 [Test worker] INFO  polymorphia.Maze - Creature Gnasher died.
+?[36mCreature Gnasher died.?[0;39mPolymorphia MAZE: turn 4
+Northwest:
+North:
+Northeast:
+Adventurer Aria(health: 2) is here
+Creature Gnasher(health: 0) is here
+West:
+Center:
+East:
+Southwest:
+South:
+Southeast:
+
+=== GAME OVER (3x3) ===
+Winner: Adventurers
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

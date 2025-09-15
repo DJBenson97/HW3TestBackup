@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="polymorphia.MazeThreeByThreeTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-09-15T05:19:07.737Z" hostname="Davids-MBP" time="0.001">
+  <properties/>
+  <testcase name="builds3x3AndRunsAFewTurnsWithManyCharacters()" classname="polymorphia.MazeThreeByThreeTest" time="0.001"/>
+  <system-out><![CDATA[23:19:07.738 [Test worker] INFO  polymorphia.Maze - Creature Gob1 died.
+?[36mCreature Gob1 died.?[0;39m23:19:07.738 [Test worker] INFO  polymorphia.Maze - Adventurer Aria died.
+?[36mAdventurer Aria died.?[0;39m]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

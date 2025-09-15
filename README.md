@@ -280,4 +280,367 @@ Use office hours, e-mail, or Piazza to reach the class staff regarding homework/
 completing the assignment.
 
 
+## DAVID BENSON
+
+#### ADDITIONS TO README BY DAVID BENSON ####
+
+Team Names:
+David Benson
+
+Java Version: 11.0.24
+
+## Game Output Samples
+- [Run 1](run-2x2.txt)  
+- [Run 2 (Includes 2 Adventurers 5 Creatures)](run-3x3.txt)
+
+I don't know how to make the text files "viewable" in the README. Because of this, I'll just also post their contents below:
+
+## Content of run-2x2:
+
+Output for test printFullRunOn2x2():
+
+Polymorphia MAZE: turn 1
+Northwest:
+Northeast:
+Southwest:
+Adventurer Alice(health: 4.75) is here
+Southeast:
+Creature Chomper(health: 5) is here
+
+Polymorphia MAZE: turn 2
+Northwest:
+Adventurer Alice(health: 4.5) is here
+Northeast:
+Southwest:
+Southeast:
+Creature Chomper(health: 5) is here
+
+Polymorphia MAZE: turn 3
+Northwest:
+Northeast:
+Southwest:
+Adventurer Alice(health: 4.25) is here
+Southeast:
+Creature Chomper(health: 5) is here
+
+Polymorphia MAZE: turn 4
+Northwest:
+Adventurer Alice(health: 4) is here
+Northeast:
+Southwest:
+Southeast:
+Creature Chomper(health: 5) is here
+
+Polymorphia MAZE: turn 5
+Northwest:
+Northeast:
+Adventurer Alice(health: 3.75) is here
+Southwest:
+Southeast:
+Creature Chomper(health: 5) is here
+
+Polymorphia MAZE: turn 6
+Northwest:
+Adventurer Alice(health: 3.5) is here
+Northeast:
+Southwest:
+Southeast:
+Creature Chomper(health: 5) is here
+
+Polymorphia MAZE: turn 7
+Northwest:
+Northeast:
+Adventurer Alice(health: 3.25) is here
+Southwest:
+Southeast:
+Creature Chomper(health: 5) is here
+
+Polymorphia MAZE: turn 8
+Northwest:
+Adventurer Alice(health: 3) is here
+Northeast:
+Southwest:
+Southeast:
+Creature Chomper(health: 5) is here
+
+Polymorphia MAZE: turn 9
+Northwest:
+Northeast:
+Adventurer Alice(health: 2.75) is here
+Southwest:
+Southeast:
+Creature Chomper(health: 5) is here
+
+Polymorphia MAZE: turn 10
+Northwest:
+Adventurer Alice(health: 2.5) is here
+Northeast:
+Southwest:
+Southeast:
+Creature Chomper(health: 5) is here
+
+Polymorphia MAZE: turn 11
+Northwest:
+Northeast:
+Southwest:
+Adventurer Alice(health: 2.25) is here
+Southeast:
+Creature Chomper(health: 5) is here
+
+Polymorphia MAZE: turn 12
+Northwest:
+Adventurer Alice(health: 2) is here
+Northeast:
+Southwest:
+Southeast:
+Creature Chomper(health: 5) is here
+
+Polymorphia MAZE: turn 13
+Northwest:
+Northeast:
+Adventurer Alice(health: 1.75) is here
+Southwest:
+Southeast:
+Creature Chomper(health: 5) is here
+
+Polymorphia MAZE: turn 14
+Northwest:
+Northeast:
+Southwest:
+Southeast:
+Adventurer Alice(health: 1.5) is here
+Creature Chomper(health: 5) is here
+
+Polymorphia MAZE: turn 15
+Northwest:
+Northeast:
+Southwest:
+Southeast:
+Adventurer Alice(health: 1) is here
+Creature Chomper(health: 2.5) is here
+
+Polymorphia MAZE: turn 16
+Northwest:
+Northeast:
+Southwest:
+Southeast:
+Adventurer Alice(health: 0.5) is here
+Creature Chomper(health: 2) is here
+
+Polymorphia MAZE: turn 17
+Northwest:
+Northeast:
+Southwest:
+Southeast:
+Adventurer Alice(health: 0) is here
+Creature Chomper(health: 1.5) is here
+
+=== GAME OVER (2x2) ===
+Winner: Creatures
+
+
+## Content of run-3x3 (2 Adventurers 5 Creatures)
+
+Output for test Output3x3ManyCharsTest, which includes the two Adventurers and five Creatures:
+
+Polymorphia MAZE: turn 1
+Northwest:
+Creature Bat2(health: 3) is here
+North:
+Northeast:
+Adventurer Bryn(health: 2.5) is here
+Creature Bat1(health: 2.5) is here
+West:
+Creature Gob1(health: 3) is here
+Center:
+Creature Gob2(health: 3) is here
+East:
+Southwest:
+Adventurer Aria(health: 4.5) is here
+Creature Gob3(health: 1.5) is here
+South:
+Southeast:
+
+Polymorphia MAZE: turn 2
+Northwest:
+Creature Bat2(health: 3) is here
+North:
+Northeast:
+Adventurer Bryn(health: 2) is here
+Creature Bat1(health: 0) is here
+West:
+Creature Gob1(health: 3) is here
+Center:
+Creature Gob2(health: 3) is here
+East:
+Southwest:
+Adventurer Aria(health: 3) is here
+Creature Gob3(health: 1) is here
+South:
+Southeast:
+
+Polymorphia MAZE: turn 3
+Northwest:
+Creature Bat2(health: 3) is here
+North:
+Northeast:
+Creature Bat1(health: 0) is here
+West:
+Creature Gob1(health: 3) is here
+Center:
+Creature Gob2(health: 3) is here
+East:
+Adventurer Bryn(health: 1.75) is here
+Southwest:
+Adventurer Aria(health: 2.5) is here
+Creature Gob3(health: 0.5) is here
+South:
+Southeast:
+
+Polymorphia MAZE: turn 4
+Northwest:
+Creature Bat2(health: 3) is here
+North:
+Northeast:
+Creature Bat1(health: 0) is here
+West:
+Creature Gob1(health: 3) is here
+Center:
+Creature Gob2(health: 3) is here
+East:
+Southwest:
+Adventurer Aria(health: 2) is here
+Creature Gob3(health: 0) is here
+South:
+Southeast:
+Adventurer Bryn(health: 1.5) is here
+
+Polymorphia MAZE: turn 5
+Northwest:
+Creature Bat2(health: 3) is here
+North:
+Northeast:
+Creature Bat1(health: 0) is here
+West:
+Creature Gob1(health: 3) is here
+Center:
+Creature Gob2(health: 3) is here
+East:
+Adventurer Bryn(health: 1.25) is here
+Southwest:
+Creature Gob3(health: 0) is here
+South:
+Adventurer Aria(health: 1.75) is here
+Southeast:
+
+Polymorphia MAZE: turn 6
+Northwest:
+Creature Bat2(health: 3) is here
+North:
+Northeast:
+Creature Bat1(health: 0) is here
+West:
+Creature Gob1(health: 3) is here
+Center:
+Adventurer Bryn(health: 1) is here
+Creature Gob2(health: 3) is here
+East:
+Southwest:
+Adventurer Aria(health: 1.5) is here
+Creature Gob3(health: 0) is here
+South:
+Southeast:
+
+Polymorphia MAZE: turn 7
+Northwest:
+Creature Bat2(health: 3) is here
+North:
+Northeast:
+Creature Bat1(health: 0) is here
+West:
+Creature Gob1(health: 3) is here
+Center:
+Adventurer Bryn(health: 0.5) is here
+Creature Gob2(health: 2.5) is here
+East:
+Southwest:
+Creature Gob3(health: 0) is here
+South:
+Adventurer Aria(health: 1.25) is here
+Southeast:
+
+Polymorphia MAZE: turn 8
+Northwest:
+Creature Bat2(health: 3) is here
+North:
+Northeast:
+Creature Bat1(health: 0) is here
+West:
+Creature Gob1(health: 3) is here
+Center:
+Adventurer Aria(health: 1) is here
+Creature Gob2(health: 2) is here
+East:
+Southwest:
+Creature Gob3(health: 0) is here
+South:
+Southeast:
+
+Polymorphia MAZE: turn 9
+Northwest:
+Creature Bat2(health: 3) is here
+North:
+Northeast:
+Creature Bat1(health: 0) is here
+West:
+Creature Gob1(health: 3) is here
+Center:
+Adventurer Aria(health: 0.5) is here
+Creature Gob2(health: 0) is here
+East:
+Southwest:
+Creature Gob3(health: 0) is here
+South:
+Southeast:
+
+Polymorphia MAZE: turn 10
+Northwest:
+Creature Bat2(health: 3) is here
+North:
+Adventurer Aria(health: 0.25) is here
+Northeast:
+Creature Bat1(health: 0) is here
+West:
+Creature Gob1(health: 3) is here
+Center:
+Creature Gob2(health: 0) is here
+East:
+Southwest:
+Creature Gob3(health: 0) is here
+South:
+Southeast:
+
+Polymorphia MAZE: turn 11
+Northwest:
+Creature Bat2(health: 3) is here
+North:
+Northeast:
+Creature Bat1(health: 0) is here
+West:
+Creature Gob1(health: 3) is here
+Center:
+Adventurer Aria(health: 0) is here
+Creature Gob2(health: 0) is here
+East:
+Southwest:
+Creature Gob3(health: 0) is here
+South:
+Southeast:
+
+=== GAME OVER (3x3, many) ===
+Winner: Creatures
+
+
+## Code coverage screenshot:
+
 

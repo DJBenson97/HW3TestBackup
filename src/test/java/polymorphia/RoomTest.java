@@ -4,36 +4,118 @@ import org.junit.jupiter.api.Test;
 import polymorphia.characters.Adventurer;
 import polymorphia.characters.Creature;
 
+import java.lang.reflect.Field;
+import java.util.List;
+
 import static org.junit.jupiter.api.Assertions.*;
 
-public class RoomTest {
+class RoomTest {
 
     @Test
-    void getRandomNeighbor() {
-        Room room = new Room("onlyRoom");
-        Room neighbor = new Room("neighbor");
-        room.addNeighbor(neighbor);
+    void connectionsAndOccupancyAndToString() {
+        Room a = new Room("A");
+        Room b = new Room("B");
 
-        assertEquals(room.getRandomNeighbor(), neighbor);
+        a.connect(b); // connect is bidirectional
+        assertTrue(a.getNeighbors().contains(b));
+        assertTrue(b.getNeighbors().contains(a));
+
+        Adventurer adv = new Adventurer("Bilbo", 5.0); // place adventurer
+        Creature cre = new Creature("Ogre", 5.0);      // place creature
+        a.place(adv);
+        a.place(cre);
+
+        assertEquals("Bilbo", a.getAdventurer().getName());
+        assertEquals("Ogre", a.getCreature().getName());
+        assertTrue(a.hasBothAlive()); // both alive → true
+
+        String s = a.toString(); // string should mention both characters
+        assertTrue(s.contains("Adventurer Bilbo"));
+        assertTrue(s.contains("Creature Ogre"));
+
+        a.removeAdventurer(); // remove adventurer, move them to B
+        b.place(adv);
+        assertFalse(a.hasBothAlive());
+        assertFalse(a.hasAdventurerOnlyAlive());
+        assertTrue(b.hasAdventurerOnlyAlive());
+
+        List<Room> ns = a.getNeighbors(); // neighbor list size should be 1
+        assertEquals(1, ns.size());
     }
 
     @Test
-    void testGetRandomNeighborOnRoomWithNoNeighbors() {
-        Room room = new Room("onlyRoom");
-
-        assertNull(room.getRandomNeighbor());
+    void nameGetter() {
+        Room r = new Room("Alpha");
+        assertEquals("Alpha", r.getName()); // covers getter
     }
 
     @Test
-    void testToString() {
-        Room room = new Room("onlyRoom");
-        room.add(new Adventurer("Bilbo"));
-        room.add(new Creature("Ogre"));
+    void connectNullSelfAndDuplicate() {
+        Room a = new Room("A");
+        Room b = new Room("B");
 
-        System.out.println(room);
+        a.connect(null); // null ignored
+        a.connect(a);    // self ignored
 
-        assertTrue(room.toString().contains("onlyRoom"));
-        assertTrue(room.toString().contains("Bilbo"));
-        assertTrue(room.toString().contains("Ogre"));
+        a.connect(b); // first connect works
+        assertTrue(a.getNeighbors().contains(b));
+        assertTrue(b.getNeighbors().contains(a));
+
+        a.connect(b); // duplicate ignored
+        assertEquals(1, a.getNeighbors().size());
+        assertEquals(1, b.getNeighbors().size());
+    }
+
+    @Test
+    void alivePredicates_allCases() throws Exception {
+        Room r = new Room("R");
+        Adventurer adv = new Adventurer("A", 5.0);
+        Creature cre = new Creature("C", 5.0);
+
+        r.place(adv);
+        r.place(cre);
+        assertTrue(r.hasBothAlive()); // both alive
+
+        Field ch = Creature.class.getDeclaredField("health"); // kill creature
+        ch.setAccessible(true);
+        ch.setDouble(cre, 0.0);
+        assertFalse(r.hasBothAlive());
+        assertTrue(r.hasAdventurerOnlyAlive()); // adventurer alive, creature dead
+
+        Field ah = Adventurer.class.getDeclaredField("health"); // kill adventurer too
+        ah.setAccessible(true);
+        ah.setDouble(adv, 0.0);
+        assertFalse(r.hasBothAlive());
+        assertFalse(r.hasAdventurerOnlyAlive()); // both dead
+    }
+
+    @Test
+    void nullOccupantsPredicates() throws Exception {
+        Room r = new Room("Nulls");
+        Adventurer adv = new Adventurer("A", 5.0);
+        Creature cre = new Creature("C", 5.0);
+
+        r.place(cre); // creature only, adventurer null
+        assertFalse(r.hasBothAlive());
+        assertFalse(r.hasAdventurerOnlyAlive());
+
+        Field creatureF = Room.class.getDeclaredField("creature"); // clear creature
+        creatureF.setAccessible(true);
+        creatureF.set(r, null);
+
+        r.place(adv); // adventurer only, creature null
+        assertFalse(r.hasBothAlive());
+        assertTrue(r.hasAdventurerOnlyAlive());
+    }
+
+    @Test
+    void adventurerOnlyFalseWhenCreatureAlive() { // adventurer alive but creature also alive = false
+        Room r = new Room("R2");
+        Adventurer adv = new Adventurer("A", 5.0);
+        Creature cre = new Creature("C", 5.0);
+        r.place(adv);
+        r.place(cre);
+
+        assertFalse(r.hasAdventurerOnlyAlive()); // fails because creature alive
     }
 }

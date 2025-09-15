@@ -8,8 +8,8 @@ class CreatureTest {
 
     @Test
     public void testConstructor() {
-        Creature hero = new Creature("Orc");
+        Creature hero = new Creature("Orc", 5.0);
         assertEquals("Orc", hero.getName());
-        assertEquals(Character.DEFAULT_INITIAL_HEALTH, hero.getHealth());
+        assertEquals(5.0, hero.getHealth());
     }
 }

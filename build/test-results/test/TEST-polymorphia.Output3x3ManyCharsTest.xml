@@ -1,0 +1,153 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="polymorphia.Output3x3ManyCharsTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-09-15T05:19:07.748Z" hostname="Davids-MBP" time="0.003">
+  <properties/>
+  <testcase name="prints3x3ManyCharactersAndWinner()" classname="polymorphia.Output3x3ManyCharsTest" time="0.003"/>
+  <system-out><![CDATA[Polymorphia MAZE: turn 1
+Northwest:
+Adventurer Aria(health: 4.5) is here
+Creature Gob2(health: 2.5) is here
+North:
+Northeast:
+West:
+Center:
+Creature Gob3(health: 3) is here
+East:
+Adventurer Bryn(health: 4.5) is here
+Creature Bat1(health: 1.5) is here
+Southwest:
+Creature Bat2(health: 3) is here
+South:
+Southeast:
+Creature Gob1(health: 3) is here
+
+23:19:07.749 [Test worker] INFO  polymorphia.Maze - Creature Gob2 died.
+?[36mCreature Gob2 died.?[0;39m23:19:07.749 [Test worker] INFO  polymorphia.Maze - Creature Bat1 died.
+?[36mCreature Bat1 died.?[0;39mPolymorphia MAZE: turn 2
+Northwest:
+Adventurer Aria(health: 4) is here
+Creature Gob2(health: 0) is here
+North:
+Northeast:
+West:
+Center:
+Creature Gob3(health: 3) is here
+East:
+Adventurer Bryn(health: 4) is here
+Creature Bat1(health: 0) is here
+Southwest:
+Creature Bat2(health: 3) is here
+South:
+Southeast:
+Creature Gob1(health: 3) is here
+
+Polymorphia MAZE: turn 3
+Northwest:
+Creature Gob2(health: 0) is here
+North:
+Northeast:
+West:
+Adventurer Aria(health: 3.75) is here
+Center:
+Adventurer Bryn(health: 3.75) is here
+Creature Gob3(health: 3) is here
+East:
+Creature Bat1(health: 0) is here
+Southwest:
+Creature Bat2(health: 3) is here
+South:
+Southeast:
+Creature Gob1(health: 3) is here
+
+23:19:07.750 [Test worker] INFO  polymorphia.Maze - Creature Gob3 died.
+?[36mCreature Gob3 died.?[0;39mPolymorphia MAZE: turn 4
+Northwest:
+Adventurer Aria(health: 3.5) is here
+Creature Gob2(health: 0) is here
+North:
+Northeast:
+West:
+Center:
+Adventurer Bryn(health: 3.25) is here
+Creature Gob3(health: 0) is here
+East:
+Creature Bat1(health: 0) is here
+Southwest:
+Creature Bat2(health: 3) is here
+South:
+Southeast:
+Creature Gob1(health: 3) is here
+
+Polymorphia MAZE: turn 5
+Northwest:
+Creature Gob2(health: 0) is here
+North:
+Northeast:
+West:
+Adventurer Bryn(health: 3) is here
+Center:
+Creature Gob3(health: 0) is here
+East:
+Creature Bat1(health: 0) is here
+Southwest:
+Creature Bat2(health: 3) is here
+South:
+Southeast:
+Creature Gob1(health: 3) is here
+
+Polymorphia MAZE: turn 6
+Northwest:
+Creature Gob2(health: 0) is here
+North:
+Northeast:
+West:
+Center:
+Creature Gob3(health: 0) is here
+East:
+Creature Bat1(health: 0) is here
+Southwest:
+Adventurer Bryn(health: 2.75) is here
+Creature Bat2(health: 3) is here
+South:
+Southeast:
+Creature Gob1(health: 3) is here
+
+Polymorphia MAZE: turn 7
+Northwest:
+Creature Gob2(health: 0) is here
+North:
+Northeast:
+West:
+Center:
+Creature Gob3(health: 0) is here
+East:
+Creature Bat1(health: 0) is here
+Southwest:
+Adventurer Bryn(health: 2.25) is here
+Creature Bat2(health: 2.5) is here
+South:
+Southeast:
+Creature Gob1(health: 3) is here
+
+23:19:07.751 [Test worker] INFO  polymorphia.Maze - Adventurer Bryn died.
+?[36mAdventurer Bryn died.?[0;39mPolymorphia MAZE: turn 8
+Northwest:
+Creature Gob2(health: 0) is here
+North:
+Northeast:
+West:
+Center:
+Creature Gob3(health: 0) is here
+East:
+Creature Bat1(health: 0) is here
+Southwest:
+Adventurer Bryn(health: 0) is here
+Creature Bat2(health: 2) is here
+South:
+Southeast:
+Creature Gob1(health: 3) is here
+
+=== GAME OVER (3x3, many) ===
+Winner: Creatures
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

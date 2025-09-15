@@ -1,0 +1,140 @@
+Output for test printFullRunOn2x2():
+
+Polymorphia MAZE: turn 1
+Northwest:
+Northeast:
+Southwest:
+Adventurer Alice(health: 4.75) is here
+Southeast:
+Creature Chomper(health: 5) is here
+
+Polymorphia MAZE: turn 2
+Northwest:
+Adventurer Alice(health: 4.5) is here
+Northeast:
+Southwest:
+Southeast:
+Creature Chomper(health: 5) is here
+
+Polymorphia MAZE: turn 3
+Northwest:
+Northeast:
+Southwest:
+Adventurer Alice(health: 4.25) is here
+Southeast:
+Creature Chomper(health: 5) is here
+
+Polymorphia MAZE: turn 4
+Northwest:
+Adventurer Alice(health: 4) is here
+Northeast:
+Southwest:
+Southeast:
+Creature Chomper(health: 5) is here
+
+Polymorphia MAZE: turn 5
+Northwest:
+Northeast:
+Adventurer Alice(health: 3.75) is here
+Southwest:
+Southeast:
+Creature Chomper(health: 5) is here
+
+Polymorphia MAZE: turn 6
+Northwest:
+Adventurer Alice(health: 3.5) is here
+Northeast:
+Southwest:
+Southeast:
+Creature Chomper(health: 5) is here
+
+Polymorphia MAZE: turn 7
+Northwest:
+Northeast:
+Adventurer Alice(health: 3.25) is here
+Southwest:
+Southeast:
+Creature Chomper(health: 5) is here
+
+Polymorphia MAZE: turn 8
+Northwest:
+Adventurer Alice(health: 3) is here
+Northeast:
+Southwest:
+Southeast:
+Creature Chomper(health: 5) is here
+
+Polymorphia MAZE: turn 9
+Northwest:
+Northeast:
+Adventurer Alice(health: 2.75) is here
+Southwest:
+Southeast:
+Creature Chomper(health: 5) is here
+
+Polymorphia MAZE: turn 10
+Northwest:
+Adventurer Alice(health: 2.5) is here
+Northeast:
+Southwest:
+Southeast:
+Creature Chomper(health: 5) is here
+
+Polymorphia MAZE: turn 11
+Northwest:
+Northeast:
+Southwest:
+Adventurer Alice(health: 2.25) is here
+Southeast:
+Creature Chomper(health: 5) is here
+
+Polymorphia MAZE: turn 12
+Northwest:
+Adventurer Alice(health: 2) is here
+Northeast:
+Southwest:
+Southeast:
+Creature Chomper(health: 5) is here
+
+Polymorphia MAZE: turn 13
+Northwest:
+Northeast:
+Adventurer Alice(health: 1.75) is here
+Southwest:
+Southeast:
+Creature Chomper(health: 5) is here
+
+Polymorphia MAZE: turn 14
+Northwest:
+Northeast:
+Southwest:
+Southeast:
+Adventurer Alice(health: 1.5) is here
+Creature Chomper(health: 5) is here
+
+Polymorphia MAZE: turn 15
+Northwest:
+Northeast:
+Southwest:
+Southeast:
+Adventurer Alice(health: 1) is here
+Creature Chomper(health: 2.5) is here
+
+Polymorphia MAZE: turn 16
+Northwest:
+Northeast:
+Southwest:
+Southeast:
+Adventurer Alice(health: 0.5) is here
+Creature Chomper(health: 2) is here
+
+Polymorphia MAZE: turn 17
+Northwest:
+Northeast:
+Southwest:
+Southeast:
+Adventurer Alice(health: 0) is here
+Creature Chomper(health: 1.5) is here
+
+=== GAME OVER (2x2) ===
+Winner: Creatures
