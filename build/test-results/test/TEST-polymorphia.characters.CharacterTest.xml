@@ -1,16 +1,23 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="polymorphia.characters.CharacterTest" tests="5" skipped="0" failures="0" errors="0" timestamp="2025-09-15T05:19:07.767Z" hostname="Davids-MBP" time="0.004">
+<testsuite name="polymorphia.characters.CharacterTest" tests="14" skipped="0" failures="0" errors="0" timestamp="2025-09-22T03:54:23.877Z" hostname="Davids-MBP" time="0.009">
   <properties/>
-  <testcase name="testMovingRoomLossOfQuarterPoint()" classname="polymorphia.characters.CharacterTest" time="0.001"/>
-  <testcase name="testToString()" classname="polymorphia.characters.CharacterTest" time="0.002"/>
-  <testcase name="testFightingMandatoryLossOfHalfAPoint()" classname="polymorphia.characters.CharacterTest" time="0.0"/>
+  <testcase name="baseCharacterFlags_areFalse()" classname="polymorphia.characters.CharacterTest" time="0.0"/>
+  <testcase name="testMovingRoomLossOfQuarterPoint()" classname="polymorphia.characters.CharacterTest" time="0.0"/>
+  <testcase name="doAction_withNoCreatureMovesAndPaysQuarter()" classname="polymorphia.characters.CharacterTest" time="0.0"/>
+  <testcase name="loseHealth_earlyReturnWhenAlreadyDead()" classname="polymorphia.characters.CharacterTest" time="0.0"/>
+  <testcase name="testToString()" classname="polymorphia.characters.CharacterTest" time="0.003"/>
+  <testcase name="doAction_onCreature_doesNothingButEvaluatesFalseBranch()" classname="polymorphia.characters.CharacterTest" time="0.0"/>
+  <testcase name="fight_elseIfBranch_whenOpponentRollsHigher()" classname="polymorphia.characters.CharacterTest" time="0.0"/>
+  <testcase name="doAction_returnsImmediatelyWhenDead()" classname="polymorphia.characters.CharacterTest" time="0.0"/>
+  <testcase name="doAction_withLiveCreatureTriggersFightPath()" classname="polymorphia.characters.CharacterTest" time="0.0"/>
+  <testcase name="doAction_adventurerWithDeadCreatureMoves()" classname="polymorphia.characters.CharacterTest" time="0.0"/>
+  <testcase name="doAction_returnsWhenNoCurrentLocation()" classname="polymorphia.characters.CharacterTest" time="0.0"/>
+  <testcase name="testFightingMandatoryLossOfHalfAPoint()" classname="polymorphia.characters.CharacterTest" time="0.001"/>
   <testcase name="testLoseHealthAndDeath()" classname="polymorphia.characters.CharacterTest" time="0.0"/>
   <testcase name="isAlive()" classname="polymorphia.characters.CharacterTest" time="0.0"/>
   <system-out><![CDATA[After moving rooms, Joe's health is: 2.75
-Joe(health: 3.0)
-23:19:07.771 [Test worker] INFO  polymorphia.characters.Character - Joe is fighting Ogre
-?[36mJoe is fighting Ogre?[0;39mAfter the fight, Joe's health is: 2.5
-23:19:07.771 [Test worker] INFO  polymorphia.characters.Character - Joe just died!
-?[36mJoe just died!?[0;39m]]></system-out>
+Adventurer Joe(health: 3)
+After the fight, Joe's health is: 2.5
+]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

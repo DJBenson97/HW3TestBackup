@@ -1,12 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="polymorphia.RoomTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2025-09-15T05:19:07.762Z" hostname="Davids-MBP" time="0.003">
+<testsuite name="polymorphia.RoomTest" tests="11" skipped="0" failures="0" errors="0" timestamp="2025-09-22T03:54:23.871Z" hostname="Davids-MBP" time="0.004">
   <properties/>
-  <testcase name="connectNullSelfAndDuplicate()" classname="polymorphia.RoomTest" time="0.001"/>
+  <testcase name="connectNullSelfAndDuplicate()" classname="polymorphia.RoomTest" time="0.0"/>
+  <testcase name="getRandomNeighbor_withNeighbor_returnsNeighbor()" classname="polymorphia.RoomTest" time="0.0"/>
   <testcase name="nullOccupantsPredicates()" classname="polymorphia.RoomTest" time="0.0"/>
-  <testcase name="nameGetter()" classname="polymorphia.RoomTest" time="0.001"/>
-  <testcase name="connectionsAndOccupancyAndToString()" classname="polymorphia.RoomTest" time="0.0"/>
-  <testcase name="adventurerOnlyFalseWhenCreatureAlive()" classname="polymorphia.RoomTest" time="0.001"/>
+  <testcase name="nameGetter()" classname="polymorphia.RoomTest" time="0.0"/>
+  <testcase name="connectionsAndOccupancyAndToString()" classname="polymorphia.RoomTest" time="0.001"/>
+  <testcase name="adventurerOnlyFalseWhenCreatureAlive()" classname="polymorphia.RoomTest" time="0.0"/>
   <testcase name="alivePredicates_allCases()" classname="polymorphia.RoomTest" time="0.0"/>
+  <testcase name="enter_nullDoesNothing()" classname="polymorphia.RoomTest" time="0.001"/>
+  <testcase name="enter_assignsAdventurerOrCreature()" classname="polymorphia.RoomTest" time="0.0"/>
+  <testcase name="enter_assignsCreatureBranchDirectly()" classname="polymorphia.RoomTest" time="0.0"/>
+  <testcase name="getRandomNeighbor_empty_returnsSelf()" classname="polymorphia.RoomTest" time="0.0"/>
   <system-out><![CDATA[]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

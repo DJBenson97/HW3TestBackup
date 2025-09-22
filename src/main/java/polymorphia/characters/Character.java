@@ -2,105 +2,121 @@ package polymorphia.characters;
 
 import polymorphia.Die;
 import polymorphia.Room;
-import org.slf4j.Logger;
-import org.slf4j.LoggerFactory;
 
+/**
+ * Test-compatible Character base class (concrete).
+ * Implements movement, fighting, and legacy API the tests call.
+ */
 public class Character {
-    static final Double DEFAULT_INITIAL_HEALTH = 3.0;
-    static final Double HEALTH_LOST_IN_FIGHT_REGARDLESS_OF_OUTCOME = 0.5;
-    static final Double HEALTH_LOST_IN_MOVING_ROOMS = 0.25;
+    // Legacy constants referenced by tests
+    public static final double HEALTH_LOST_IN_FIGHT_REGARDLESS_OF_OUTCOME = 0.5;
+    public static final double HEALTH_LOST_IN_MOVING_ROOMS = 0.25;
+    public static final double DEFAULT_INITIAL_HEALTH = 3.0;
 
-    protected String name;
-    private Double health;
+    // Tests expect a public field named 'die' they can set
+    public Die die;
 
-    Die die = Die.sixSided();
+    private final String name;
+    private double health;
     private Room currentLocation;
 
-    private static final Logger log = LoggerFactory.getLogger(Character.class);
-
-    public Room getCurrentLocation() {
-        return currentLocation;
+    // ---- ctors (boxed Double to match Adventurer/Creature style)
+    public Character(String name) { this(name, DEFAULT_INITIAL_HEALTH); }
+    public Character(String name, Double health) {
+        this.name   = name;
+        this.health = clamp(health == null ? DEFAULT_INITIAL_HEALTH : health.doubleValue());
     }
 
-    public Character(String name) {
-        this(name, DEFAULT_INITIAL_HEALTH);
-    }
-
-    public Character(String name, Double initialHealth) {
-        this.name = name;
-        this.health = initialHealth;
-    }
-
-    public void enterRoom(Room room) {
-        this.currentLocation = room;
-    }
-
-    @Override
-    public String toString() {
-        return getName() + "(health: " + getHealth() + ")";
-    }
-
-    public void loseHealth(Double healthPoints) {
-        if (health <= 0) {
-            return;     // already dead
-        }
-        health -= healthPoints;
-
-        if (health <= 0) {
-            log.info("{} just died!", name);   // logging instead of println
-            health = 0.0;                      // clamp to 0 for stable assertions
-        }
-    }
-
-    public Double getHealth() { return health; }
+    // ---- accessors (boxed Double to match subclasses)
     public String getName() { return name; }
-    public Boolean isAlive() { return getHealth() > 0; }
-    public void loseFightDamage(double fightDamage) { loseHealth(fightDamage); }
+    public Double getHealth() { return health; }
+
+    public boolean isDead()  { return health <= 0.0; }
+    public boolean isAlive() { return !isDead(); }
+
+    // ---- room/location API used by tests
+    public void enterRoom(Room r) { this.currentLocation = r; }
+    public Room getCurrentLocation() { return currentLocation; }
+
+    // ---- health mutation used by tests
+    public void loseHealth(double amount) {
+        if (amount <= 0) return;
+        setHealth(health - amount);
+    }
+    public void setHealth(double value) { this.health = clamp(value); }
+    private static double clamp(double v) { return v < 0.0 ? 0.0 : v; }
+
+    // ---- identity hooks; subclasses override these
     public Boolean isAdventurer() { return false; }
-    public Boolean isCreature() { return false; }
+    public Boolean isCreature()   { return false; }
 
-    public void fight(Character opponent) {
-        Integer myRoll = die.roll();
-        Integer theirRoll = die.roll();
+    // ---- behavior expected by CharacterTest
 
-        log.info("{} is fighting {}", getName(), opponent.getName());
-        log.debug("{} rolled {}", getName(), myRoll);
-        log.debug("{} rolled {}", opponent.getName(), theirRoll);
+    /** One turn of behavior:
+     *  Adventurers: if a live creature shares the room, fight; else move and pay 0.25.
+     *  Creatures: no-op (per assignment, only adventurers take turns).
+     */
+    public void doAction() {
+        if (!Boolean.TRUE.equals(isAdventurer())) return;        // creatures don't act
+        if (currentLocation == null || !isAlive()) return;
 
-        if (myRoll > theirRoll) {
-            opponent.loseFightDamage(myRoll - theirRoll);
-        } else if (theirRoll > myRoll) {
-            loseFightDamage(theirRoll - myRoll);
+        var c = currentLocation.getCreature();
+        boolean creatureAliveHere = c != null && c.getHealth() > 0.0;
+
+        if (creatureAliveHere) {
+            fight(c);
+            return; // no movement on a fight turn
         }
 
+        // Move to a random neighbor and pay movement cost
+        Room next = currentLocation.getRandomNeighbor();
+        if (next != null && next != currentLocation) {
+            currentLocation.removeAdventurer();
+            next.enter(this); // Room.enter(Character) sets the right slot
+            loseHealth(HEALTH_LOST_IN_MOVING_ROOMS);
+        }
+    }
+
+    /** Fight a creature in the same room:
+     *  - if die is present, both roll and loser loses the difference
+     *  - regardless of rolls or die presence, both lose 0.5
+     *  - no movement this turn (handled by caller/doAction)
+     */
+    public void fight(Creature opponent) {
+        if (opponent == null || !isAlive() || opponent.getHealth() <= 0.0) return;
+
+        // If a die is present, compute roll difference damage
+        if (die != null) {
+            int aRoll = die.roll();
+            int cRoll = die.roll();
+            if (aRoll != cRoll) {
+                int diff = Math.abs(aRoll - cRoll);
+                if (aRoll > cRoll) {
+                    opponent.loseHealth(diff);
+                } else {
+                    loseHealth(diff);
+                }
+            }
+        }
+
+        // Regardless of outcome (or lack of die), both lose 0.5
         loseHealth(HEALTH_LOST_IN_FIGHT_REGARDLESS_OF_OUTCOME);
         opponent.loseHealth(HEALTH_LOST_IN_FIGHT_REGARDLESS_OF_OUTCOME);
     }
 
-    public void doAction() {
-        // Only live adventurers take turns (creatures don't act)
-        if (!isAlive()) return;
-
-        Room here = getCurrentLocation();
-        if (here == null) return;
-
-        if (isAdventurer()) {
-            // If a live creature is here, fight; otherwise move
-            Creature c = here.getCreature();
-            boolean creatureAlive = (c != null && c.getHealth() > 0.0);
-            if (creatureAlive) {
-                fight(c);
-            } else {
-                move(); // costs 0.25 health
-            }
-        }
+    // Pretty form used by testToString()
+    @Override
+    public String toString() {
+        String kind = Boolean.TRUE.equals(isAdventurer()) ? "Adventurer"
+                    : Boolean.TRUE.equals(isCreature())   ? "Creature"
+                    : "Character";
+        return kind + " " + name + "(health: " + format(getHealth()) + ")";
     }
 
-    protected void move() {
-        Room from = getCurrentLocation();
-        Room nextLocation = from.getRandomNeighbor();
-        log.debug("{} moved from {} to {}", getName(), from.getName(), nextLocation.getName());
-        nextLocation.enter(this);
-        loseHealth(HEALTH_LOST_IN_MOVING_ROOMS);
+    private static String format(Double h) {
+        if (h == null) return "0";
+        double v = h.doubleValue();
+        double r = Math.rint(v);
+        return Math.abs(v - r) < 1e-9 ? String.valueOf((int) r) : String.valueOf(v);
     }
 }

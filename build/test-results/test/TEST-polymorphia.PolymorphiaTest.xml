@@ -1,97 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="polymorphia.PolymorphiaTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2025-09-15T05:19:07.754Z" hostname="Davids-MBP" time="0.007">
+<testsuite name="polymorphia.PolymorphiaTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2025-09-22T03:54:23.864Z" hostname="Davids-MBP" time="0.006">
   <properties/>
   <testcase name="testGame()" classname="polymorphia.PolymorphiaTest" time="0.001"/>
-  <testcase name="playSkipsLoopImmediatelyWhenMazeAlreadyOver()" classname="polymorphia.PolymorphiaTest" time="0.0"/>
-  <testcase name="isOverBeforeAndAfterPlay()" classname="polymorphia.PolymorphiaTest" time="0.002"/>
-  <testcase name="playSkipsLoopBecauseTurnExceedsLimit()" classname="polymorphia.PolymorphiaTest" time="0.003"/>
-  <system-out><![CDATA[23:19:07.755 [Test worker] INFO  polymorphia.Polymorphia - Starting play...
-?[36mStarting play...?[0;39m23:19:07.755 [Test worker] INFO  polymorphia.Polymorphia - 
-Polymorphia MAZE: turn 1
-Northwest:
-Adventurer Bilbo(health: 4.75) is here
-Creature Ogre(health: 5) is here
-Northeast:
-Southwest:
-Southeast:
-?[36m
-Polymorphia MAZE: turn 1
-Northwest:
-Adventurer Bilbo(health: 4.75) is here
-Creature Ogre(health: 5) is here
-Northeast:
-Southwest:
-Southeast:?[0;39m23:19:07.755 [Test worker] INFO  polymorphia.Polymorphia - 
-Polymorphia MAZE: turn 2
-Northwest:
-Adventurer Bilbo(health: 3.25) is here
-Creature Ogre(health: 4.5) is here
-Northeast:
-Southwest:
-Southeast:
-?[36m
-Polymorphia MAZE: turn 2
-Northwest:
-Adventurer Bilbo(health: 3.25) is here
-Creature Ogre(health: 4.5) is here
-Northeast:
-Southwest:
-Southeast:?[0;39m23:19:07.755 [Test worker] INFO  polymorphia.Polymorphia - 
-Polymorphia MAZE: turn 3
-Northwest:
-Adventurer Bilbo(health: 2.75) is here
-Creature Ogre(health: 4) is here
-Northeast:
-Southwest:
-Southeast:
-?[36m
-Polymorphia MAZE: turn 3
-Northwest:
-Adventurer Bilbo(health: 2.75) is here
-Creature Ogre(health: 4) is here
-Northeast:
-Southwest:
-Southeast:?[0;39m23:19:07.755 [Test worker] INFO  polymorphia.Polymorphia - 
-Polymorphia MAZE: turn 4
-Northwest:
-Adventurer Bilbo(health: 2.25) is here
-Creature Ogre(health: 1.5) is here
-Northeast:
-Southwest:
-Southeast:
-?[36m
-Polymorphia MAZE: turn 4
-Northwest:
-Adventurer Bilbo(health: 2.25) is here
-Creature Ogre(health: 1.5) is here
-Northeast:
-Southwest:
-Southeast:?[0;39m23:19:07.756 [Test worker] INFO  polymorphia.Maze - Creature Ogre died.
-?[36mCreature Ogre died.?[0;39m23:19:07.756 [Test worker] INFO  polymorphia.Polymorphia - 
-Polymorphia MAZE: turn 5
-Northwest:
-Adventurer Bilbo(health: 1.75) is here
-Creature Ogre(health: 0) is here
-Northeast:
-Southwest:
-Southeast:
-?[36m
-Polymorphia MAZE: turn 5
-Northwest:
-Adventurer Bilbo(health: 1.75) is here
-Creature Ogre(health: 0) is here
-Northeast:
-Southwest:
-Southeast:?[0;39m23:19:07.756 [Test worker] INFO  polymorphia.Polymorphia - Game over. Winner: Adventurers
-?[36mGame over. Winner: Adventurers?[0;39m23:19:07.757 [Test worker] INFO  polymorphia.Polymorphia - Starting play...
-?[36mStarting play...?[0;39m23:19:07.757 [Test worker] INFO  polymorphia.Polymorphia - Game over. Winner: Adventurers
-?[36mGame over. Winner: Adventurers?[0;39m23:19:07.757 [Test worker] INFO  polymorphia.Polymorphia - Starting play...
-?[36mStarting play...?[0;39m23:19:07.757 [Test worker] INFO  polymorphia.Polymorphia - 
+  <testcase name="playSkipsLoopImmediatelyWhenMazeAlreadyOver()" classname="polymorphia.PolymorphiaTest" time="0.001"/>
+  <testcase name="isOverBeforeAndAfterPlay()" classname="polymorphia.PolymorphiaTest" time="0.001"/>
+  <testcase name="playSkipsLoopBecauseTurnExceedsLimit()" classname="polymorphia.PolymorphiaTest" time="0.002"/>
+  <system-out><![CDATA[21:54:23.865 [Test worker] INFO  polymorphia.Polymorphia - Starting play...
+?[36mStarting play...?[0;39m21:54:23.865 [Test worker] INFO  polymorphia.Polymorphia - 
 Polymorphia MAZE: turn 1
 Northwest:
 Northeast:
 Adventurer Bilbo(health: 4.5) is here
-Creature Ogre(health: 3.5) is here
+Creature Ogre(health: 1.5) is here
 Southwest:
 Southeast:
 ?[36m
@@ -99,238 +19,302 @@ Polymorphia MAZE: turn 1
 Northwest:
 Northeast:
 Adventurer Bilbo(health: 4.5) is here
+Creature Ogre(health: 1.5) is here
+Southwest:
+Southeast:?[0;39m21:54:23.865 [Test worker] INFO  polymorphia.Maze - Adventurer Bilbo died.
+?[36mAdventurer Bilbo died.?[0;39m21:54:23.865 [Test worker] INFO  polymorphia.Polymorphia - 
+Polymorphia MAZE: turn 2
+Northwest:
+Northeast:
+Adventurer Bilbo(health: 0) is here
+Creature Ogre(health: 1) is here
+Southwest:
+Southeast:
+?[36m
+Polymorphia MAZE: turn 2
+Northwest:
+Northeast:
+Adventurer Bilbo(health: 0) is here
+Creature Ogre(health: 1) is here
+Southwest:
+Southeast:?[0;39m21:54:23.865 [Test worker] INFO  polymorphia.Polymorphia - Game over. Winner: Creatures
+?[36mGame over. Winner: Creatures?[0;39m21:54:23.866 [Test worker] INFO  polymorphia.Polymorphia - Starting play...
+?[36mStarting play...?[0;39m21:54:23.866 [Test worker] INFO  polymorphia.Polymorphia - Game over. Winner: Adventurers
+?[36mGame over. Winner: Adventurers?[0;39m21:54:23.866 [Test worker] INFO  polymorphia.Polymorphia - Starting play...
+?[36mStarting play...?[0;39m21:54:23.866 [Test worker] INFO  polymorphia.Polymorphia - 
+Polymorphia MAZE: turn 1
+Northwest:
+Northeast:
+Adventurer Bilbo(health: 4.75) is here
+Southwest:
+Creature Ogre(health: 5) is here
+Southeast:
+?[36m
+Polymorphia MAZE: turn 1
+Northwest:
+Northeast:
+Adventurer Bilbo(health: 4.75) is here
+Southwest:
+Creature Ogre(health: 5) is here
+Southeast:?[0;39m21:54:23.866 [Test worker] INFO  polymorphia.Polymorphia - 
+Polymorphia MAZE: turn 2
+Northwest:
+Northeast:
+Southwest:
+Creature Ogre(health: 5) is here
+Southeast:
+Adventurer Bilbo(health: 4.5) is here
+?[36m
+Polymorphia MAZE: turn 2
+Northwest:
+Northeast:
+Southwest:
+Creature Ogre(health: 5) is here
+Southeast:
+Adventurer Bilbo(health: 4.5) is here?[0;39m21:54:23.866 [Test worker] INFO  polymorphia.Polymorphia - 
+Polymorphia MAZE: turn 3
+Northwest:
+Northeast:
+Adventurer Bilbo(health: 4.25) is here
+Southwest:
+Creature Ogre(health: 5) is here
+Southeast:
+?[36m
+Polymorphia MAZE: turn 3
+Northwest:
+Northeast:
+Adventurer Bilbo(health: 4.25) is here
+Southwest:
+Creature Ogre(health: 5) is here
+Southeast:?[0;39m21:54:23.867 [Test worker] INFO  polymorphia.Polymorphia - 
+Polymorphia MAZE: turn 4
+Northwest:
+Northeast:
+Southwest:
+Creature Ogre(health: 5) is here
+Southeast:
+Adventurer Bilbo(health: 4) is here
+?[36m
+Polymorphia MAZE: turn 4
+Northwest:
+Northeast:
+Southwest:
+Creature Ogre(health: 5) is here
+Southeast:
+Adventurer Bilbo(health: 4) is here?[0;39m21:54:23.867 [Test worker] INFO  polymorphia.Polymorphia - 
+Polymorphia MAZE: turn 5
+Northwest:
+Northeast:
+Southwest:
+Adventurer Bilbo(health: 3.75) is here
+Creature Ogre(health: 5) is here
+Southeast:
+?[36m
+Polymorphia MAZE: turn 5
+Northwest:
+Northeast:
+Southwest:
+Adventurer Bilbo(health: 3.75) is here
+Creature Ogre(health: 5) is here
+Southeast:?[0;39m21:54:23.867 [Test worker] INFO  polymorphia.Polymorphia - 
+Polymorphia MAZE: turn 6
+Northwest:
+Northeast:
+Southwest:
+Adventurer Bilbo(health: 3.25) is here
+Creature Ogre(health: 4.5) is here
+Southeast:
+?[36m
+Polymorphia MAZE: turn 6
+Northwest:
+Northeast:
+Southwest:
+Adventurer Bilbo(health: 3.25) is here
+Creature Ogre(health: 4.5) is here
+Southeast:?[0;39m21:54:23.867 [Test worker] INFO  polymorphia.Polymorphia - 
+Polymorphia MAZE: turn 7
+Northwest:
+Northeast:
+Southwest:
+Adventurer Bilbo(health: 1.75) is here
+Creature Ogre(health: 4) is here
+Southeast:
+?[36m
+Polymorphia MAZE: turn 7
+Northwest:
+Northeast:
+Southwest:
+Adventurer Bilbo(health: 1.75) is here
+Creature Ogre(health: 4) is here
+Southeast:?[0;39m21:54:23.867 [Test worker] INFO  polymorphia.Maze - Adventurer Bilbo died.
+?[36mAdventurer Bilbo died.?[0;39m21:54:23.867 [Test worker] INFO  polymorphia.Polymorphia - 
+Polymorphia MAZE: turn 8
+Northwest:
+Northeast:
+Southwest:
+Adventurer Bilbo(health: 0) is here
 Creature Ogre(health: 3.5) is here
-Southwest:
-Southeast:?[0;39m23:19:07.757 [Test worker] INFO  polymorphia.Polymorphia - 
-Polymorphia MAZE: turn 2
-Northwest:
-Northeast:
-Adventurer Bilbo(health: 3) is here
-Creature Ogre(health: 3) is here
-Southwest:
 Southeast:
 ?[36m
-Polymorphia MAZE: turn 2
+Polymorphia MAZE: turn 8
 Northwest:
 Northeast:
-Adventurer Bilbo(health: 3) is here
-Creature Ogre(health: 3) is here
 Southwest:
-Southeast:?[0;39m23:19:07.758 [Test worker] INFO  polymorphia.Polymorphia - 
-Polymorphia MAZE: turn 3
-Northwest:
-Northeast:
-Adventurer Bilbo(health: 2.5) is here
-Creature Ogre(health: 2.5) is here
-Southwest:
-Southeast:
-?[36m
-Polymorphia MAZE: turn 3
-Northwest:
-Northeast:
-Adventurer Bilbo(health: 2.5) is here
-Creature Ogre(health: 2.5) is here
-Southwest:
-Southeast:?[0;39m23:19:07.758 [Test worker] INFO  polymorphia.Polymorphia - 
-Polymorphia MAZE: turn 4
-Northwest:
-Northeast:
-Adventurer Bilbo(health: 2) is here
-Creature Ogre(health: 1) is here
-Southwest:
-Southeast:
-?[36m
-Polymorphia MAZE: turn 4
-Northwest:
-Northeast:
-Adventurer Bilbo(health: 2) is here
-Creature Ogre(health: 1) is here
-Southwest:
-Southeast:?[0;39m23:19:07.758 [Test worker] INFO  polymorphia.Polymorphia - 
-Polymorphia MAZE: turn 5
-Northwest:
-Northeast:
-Adventurer Bilbo(health: 0.5) is here
-Creature Ogre(health: 0.5) is here
-Southwest:
-Southeast:
-?[36m
-Polymorphia MAZE: turn 5
-Northwest:
-Northeast:
-Adventurer Bilbo(health: 0.5) is here
-Creature Ogre(health: 0.5) is here
-Southwest:
-Southeast:?[0;39m23:19:07.758 [Test worker] INFO  polymorphia.Maze - Creature Ogre died.
-?[36mCreature Ogre died.?[0;39m23:19:07.758 [Test worker] INFO  polymorphia.Maze - Adventurer Bilbo died.
-?[36mAdventurer Bilbo died.?[0;39m23:19:07.758 [Test worker] INFO  polymorphia.Polymorphia - 
-Polymorphia MAZE: turn 6
-Northwest:
-Northeast:
 Adventurer Bilbo(health: 0) is here
-Creature Ogre(health: 0) is here
-Southwest:
-Southeast:
-?[36m
-Polymorphia MAZE: turn 6
-Northwest:
-Northeast:
-Adventurer Bilbo(health: 0) is here
-Creature Ogre(health: 0) is here
-Southwest:
-Southeast:?[0;39m23:19:07.758 [Test worker] INFO  polymorphia.Polymorphia - Game over. Winner: Creatures
-?[36mGame over. Winner: Creatures?[0;39m23:19:07.759 [Test worker] INFO  polymorphia.Polymorphia - Starting play...
-?[36mStarting play...?[0;39m23:19:07.759 [Test worker] INFO  polymorphia.Polymorphia - 
+Creature Ogre(health: 3.5) is here
+Southeast:?[0;39m21:54:23.867 [Test worker] INFO  polymorphia.Polymorphia - Game over. Winner: Creatures
+?[36mGame over. Winner: Creatures?[0;39m21:54:23.868 [Test worker] INFO  polymorphia.Polymorphia - Starting play...
+?[36mStarting play...?[0;39m21:54:23.868 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 1
 ?[36m
-turn 1?[0;39m23:19:07.759 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 1?[0;39m21:54:23.868 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 2
 ?[36m
-turn 2?[0;39m23:19:07.759 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 2?[0;39m21:54:23.868 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 3
 ?[36m
-turn 3?[0;39m23:19:07.759 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 3?[0;39m21:54:23.868 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 4
 ?[36m
-turn 4?[0;39m23:19:07.759 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 4?[0;39m21:54:23.868 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 5
 ?[36m
-turn 5?[0;39m23:19:07.759 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 5?[0;39m21:54:23.868 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 6
 ?[36m
-turn 6?[0;39m23:19:07.759 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 6?[0;39m21:54:23.868 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 7
 ?[36m
-turn 7?[0;39m23:19:07.759 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 7?[0;39m21:54:23.868 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 8
 ?[36m
-turn 8?[0;39m23:19:07.759 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 8?[0;39m21:54:23.868 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 9
 ?[36m
-turn 9?[0;39m23:19:07.759 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 9?[0;39m21:54:23.868 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 10
 ?[36m
-turn 10?[0;39m23:19:07.760 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 10?[0;39m21:54:23.868 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 11
 ?[36m
-turn 11?[0;39m23:19:07.760 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 11?[0;39m21:54:23.868 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 12
 ?[36m
-turn 12?[0;39m23:19:07.760 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 12?[0;39m21:54:23.869 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 13
 ?[36m
-turn 13?[0;39m23:19:07.760 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 13?[0;39m21:54:23.869 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 14
 ?[36m
-turn 14?[0;39m23:19:07.760 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 14?[0;39m21:54:23.869 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 15
 ?[36m
-turn 15?[0;39m23:19:07.760 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 15?[0;39m21:54:23.869 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 16
 ?[36m
-turn 16?[0;39m23:19:07.760 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 16?[0;39m21:54:23.869 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 17
 ?[36m
-turn 17?[0;39m23:19:07.760 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 17?[0;39m21:54:23.869 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 18
 ?[36m
-turn 18?[0;39m23:19:07.760 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 18?[0;39m21:54:23.869 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 19
 ?[36m
-turn 19?[0;39m23:19:07.760 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 19?[0;39m21:54:23.869 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 20
 ?[36m
-turn 20?[0;39m23:19:07.760 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 20?[0;39m21:54:23.869 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 21
 ?[36m
-turn 21?[0;39m23:19:07.760 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 21?[0;39m21:54:23.869 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 22
 ?[36m
-turn 22?[0;39m23:19:07.760 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 22?[0;39m21:54:23.869 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 23
 ?[36m
-turn 23?[0;39m23:19:07.760 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 23?[0;39m21:54:23.869 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 24
 ?[36m
-turn 24?[0;39m23:19:07.760 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 24?[0;39m21:54:23.869 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 25
 ?[36m
-turn 25?[0;39m23:19:07.760 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 25?[0;39m21:54:23.869 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 26
 ?[36m
-turn 26?[0;39m23:19:07.760 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 26?[0;39m21:54:23.869 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 27
 ?[36m
-turn 27?[0;39m23:19:07.760 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 27?[0;39m21:54:23.869 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 28
 ?[36m
-turn 28?[0;39m23:19:07.761 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 28?[0;39m21:54:23.869 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 29
 ?[36m
-turn 29?[0;39m23:19:07.761 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 29?[0;39m21:54:23.869 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 30
 ?[36m
-turn 30?[0;39m23:19:07.761 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 30?[0;39m21:54:23.869 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 31
 ?[36m
-turn 31?[0;39m23:19:07.761 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 31?[0;39m21:54:23.869 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 32
 ?[36m
-turn 32?[0;39m23:19:07.761 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 32?[0;39m21:54:23.869 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 33
 ?[36m
-turn 33?[0;39m23:19:07.761 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 33?[0;39m21:54:23.870 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 34
 ?[36m
-turn 34?[0;39m23:19:07.761 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 34?[0;39m21:54:23.870 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 35
 ?[36m
-turn 35?[0;39m23:19:07.761 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 35?[0;39m21:54:23.870 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 36
 ?[36m
-turn 36?[0;39m23:19:07.761 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 36?[0;39m21:54:23.870 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 37
 ?[36m
-turn 37?[0;39m23:19:07.761 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 37?[0;39m21:54:23.870 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 38
 ?[36m
-turn 38?[0;39m23:19:07.761 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 38?[0;39m21:54:23.870 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 39
 ?[36m
-turn 39?[0;39m23:19:07.761 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 39?[0;39m21:54:23.870 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 40
 ?[36m
-turn 40?[0;39m23:19:07.761 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 40?[0;39m21:54:23.870 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 41
 ?[36m
-turn 41?[0;39m23:19:07.761 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 41?[0;39m21:54:23.870 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 42
 ?[36m
-turn 42?[0;39m23:19:07.761 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 42?[0;39m21:54:23.870 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 43
 ?[36m
-turn 43?[0;39m23:19:07.761 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 43?[0;39m21:54:23.870 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 44
 ?[36m
-turn 44?[0;39m23:19:07.761 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 44?[0;39m21:54:23.870 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 45
 ?[36m
-turn 45?[0;39m23:19:07.761 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 45?[0;39m21:54:23.870 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 46
 ?[36m
-turn 46?[0;39m23:19:07.761 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 46?[0;39m21:54:23.870 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 47
 ?[36m
-turn 47?[0;39m23:19:07.761 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 47?[0;39m21:54:23.870 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 48
 ?[36m
-turn 48?[0;39m23:19:07.761 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 48?[0;39m21:54:23.870 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 49
 ?[36m
-turn 49?[0;39m23:19:07.762 [Test worker] INFO  polymorphia.Polymorphia - 
+turn 49?[0;39m21:54:23.870 [Test worker] INFO  polymorphia.Polymorphia - 
 turn 50
 ?[36m
-turn 50?[0;39m23:19:07.762 [Test worker] INFO  polymorphia.Polymorphia - Game over. Winner: Adventurers
+turn 50?[0;39m21:54:23.870 [Test worker] INFO  polymorphia.Polymorphia - Game over. Winner: Adventurers
 ?[36mGame over. Winner: Adventurers?[0;39m]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

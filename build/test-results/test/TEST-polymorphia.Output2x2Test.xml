@@ -1,45 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="polymorphia.Output2x2Test" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-09-15T05:19:07.739Z" hostname="Davids-MBP" time="0.008">
+<testsuite name="polymorphia.Output2x2Test" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-09-22T03:54:23.852Z" hostname="Davids-MBP" time="0.001">
   <properties/>
-  <testcase name="printFullRunOn2x2()" classname="polymorphia.Output2x2Test" time="0.008"/>
+  <testcase name="printFullRunOn2x2()" classname="polymorphia.Output2x2Test" time="0.001"/>
   <system-out><![CDATA[Polymorphia MAZE: turn 1
 Northwest:
 Northeast:
-Adventurer Alice(health: 4.75) is here
 Southwest:
+Adventurer Alice(health: 4.75) is here
 Creature Chomper(health: 5) is here
 Southeast:
 
 Polymorphia MAZE: turn 2
 Northwest:
-Adventurer Alice(health: 4.5) is here
-Northeast:
-Southwest:
-Creature Chomper(health: 5) is here
-Southeast:
-
-Polymorphia MAZE: turn 3
-Northwest:
-Northeast:
-Southwest:
-Adventurer Alice(health: 4.25) is here
-Creature Chomper(health: 5) is here
-Southeast:
-
-Polymorphia MAZE: turn 4
-Northwest:
-Northeast:
-Southwest:
-Adventurer Alice(health: 3.75) is here
-Creature Chomper(health: 1.5) is here
-Southeast:
-
-23:19:07.746 [Test worker] INFO  polymorphia.Maze - Creature Chomper died.
-?[36mCreature Chomper died.?[0;39mPolymorphia MAZE: turn 5
-Northwest:
 Northeast:
 Southwest:
 Adventurer Alice(health: 3.25) is here
+Creature Chomper(health: 4.5) is here
+Southeast:
+
+21:54:23.853 [Test worker] INFO  polymorphia.Maze - Creature Chomper died.
+?[36mCreature Chomper died.?[0;39mPolymorphia MAZE: turn 3
+Northwest:
+Northeast:
+Southwest:
+Adventurer Alice(health: 2.75) is here
 Creature Chomper(health: 0) is here
 Southeast:
 

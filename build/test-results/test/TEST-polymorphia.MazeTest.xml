@@ -1,15 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuite name="polymorphia.MazeTest" tests="7" skipped="0" failures="0" errors="0" timestamp="2025-09-15T05:19:07.634Z" hostname="Davids-MBP" time="0.102">
+<testsuite name="polymorphia.MazeTest" tests="13" skipped="0" failures="0" errors="0" timestamp="2025-09-22T03:54:23.737Z" hostname="Davids-MBP" time="0.113">
   <properties/>
-  <testcase name="forcesFightBranchTie()" classname="polymorphia.MazeTest" time="0.094"/>
-  <testcase name="elseIfEvaluatedFalse_adventurerDeadNoMove()" classname="polymorphia.MazeTest" time="0.0"/>
-  <testcase name="forcesFightBranchArLess()" classname="polymorphia.MazeTest" time="0.004"/>
-  <testcase name="coLocatedButCreatureDead_triggersMoveAndCoversLastOperand()" classname="polymorphia.MazeTest" time="0.0"/>
-  <testcase name="forcesFightBranchArGreater()" classname="polymorphia.MazeTest" time="0.001"/>
-  <testcase name="forcesMoveBranchAndRoomOfCreatureNull()" classname="polymorphia.MazeTest" time="0.0"/>
+  <testcase name="forcesFightBranchTie()" classname="polymorphia.MazeTest" time="0.095"/>
+  <testcase name="elseIfEvaluatedFalse_adventurerDeadNoMove()" classname="polymorphia.MazeTest" time="0.001"/>
+  <testcase name="moveLoopSkipsWhenNoRoomFound()" classname="polymorphia.MazeTest" time="0.001"/>
+  <testcase name="forcesFightBranchArLess()" classname="polymorphia.MazeTest" time="0.009"/>
+  <testcase name="coLocatedButCreatureDead_triggersMoveAndCoversLastOperand()" classname="polymorphia.MazeTest" time="0.001"/>
+  <testcase name="randomFreeRoomForAdventurer_returnsEmptySlot()" classname="polymorphia.MazeTest" time="0.0"/>
+  <testcase name="forcesFightBranchArGreater()" classname="polymorphia.MazeTest" time="0.0"/>
+  <testcase name="forcesMoveBranchAndRoomOfCreatureNull()" classname="polymorphia.MazeTest" time="0.001"/>
+  <testcase name="moveSkipsWhenRoomHasNoNeighbors()" classname="polymorphia.MazeTest" time="0.0"/>
+  <testcase name="roomNames_for3x3_containsAllNine()" classname="polymorphia.MazeTest" time="0.001"/>
+  <testcase name="privateHelper_currentRoomOf_and_roomOf_coverBothPaths()" classname="polymorphia.MazeTest" time="0.0"/>
   <testcase name="populateRunTurnAndIsOver()" classname="polymorphia.MazeTest" time="0.0"/>
-  <system-out><![CDATA[23:19:07.731 [Test worker] INFO  polymorphia.Maze - Adventurer A died.
-?[36mAdventurer A died.?[0;39m23:19:07.735 [Test worker] INFO  polymorphia.Maze - Creature C died.
+  <testcase name="fightLoopSkippedWhenAdventurerDead()" classname="polymorphia.MazeTest" time="0.001"/>
+  <system-out><![CDATA[21:54:23.835 [Test worker] INFO  polymorphia.Maze - Adventurer A died.
+?[36mAdventurer A died.?[0;39m21:54:23.846 [Test worker] INFO  polymorphia.Maze - Creature C died.
 ?[36mCreature C died.?[0;39m]]></system-out>
   <system-err><![CDATA[]]></system-err>
 </testsuite>

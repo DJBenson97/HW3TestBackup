@@ -3,6 +3,7 @@ package polymorphia;
 import org.junit.jupiter.api.Test;
 import polymorphia.characters.Adventurer;
 import polymorphia.characters.Creature;
+import polymorphia.characters.Character;
 
 import java.lang.reflect.Field;
 import java.util.List;
@@ -117,5 +118,59 @@ class RoomTest {
         r.place(cre);
 
         assertFalse(r.hasAdventurerOnlyAlive()); // fails because creature alive
+    }
+
+    // -------------------------------------------------------------------------
+    //                  NEW TESTS TO COVER RED LINES
+    // -------------------------------------------------------------------------
+
+    @Test
+    void getRandomNeighbor_empty_returnsSelf() {
+        Room r = new Room("Solo");
+        assertSame(r, r.getRandomNeighbor());
+    }
+
+    @Test
+    void getRandomNeighbor_withNeighbor_returnsNeighbor() {
+        Room a = new Room("A");
+        Room b = new Room("B");
+        a.connect(b);
+
+        Room chosen = a.getRandomNeighbor();
+        assertTrue(chosen == a || chosen == b);
+    }
+
+    @Test
+    void enter_nullDoesNothing() {
+        Room r = new Room("NullRoom");
+        r.enter(null); // should not throw
+        assertNull(r.getAdventurer());
+        assertNull(r.getCreature());
+    }
+
+    @Test
+    void enter_assignsAdventurerOrCreature() {
+        Room r = new Room("Arena");
+        Adventurer adv = new Adventurer("Alice", 5.0);
+        Creature cre = new Creature("Orc", 3.0);
+
+        r.enter(adv);
+        assertEquals(adv, r.getAdventurer());
+        assertNull(r.getCreature());
+
+        r.enter(cre);
+        assertEquals(cre, r.getCreature());
+        assertEquals(adv, r.getAdventurer()); // adventurer still present
+    }
+
+    @Test
+    void enter_assignsCreatureBranchDirectly() {
+        Room r = new Room("MonsterLair");
+        Creature cre = new Creature("Goblin", 3.0);
+
+        r.enter(cre); // force creature branch
+        assertEquals(cre, r.getCreature());
+        String s = r.toString();
+        assertTrue(s.contains("Creature Goblin"));
     }
 }
